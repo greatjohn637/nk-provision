@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Summary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">Mom Provisions</div>
+</header>
+
+<section class="page-title">
+  <h2>Your Booking</h2>
+  <p>Review items and send booking via WhatsApp.</p>
+</section>
+
+<section id="summary"></section>
+
+<a id="whatsappLink" class="whatsapp-btn" target="_blank">
+  Send Booking on WhatsApp
+</a>
+
+<script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let summary = document.getElementById("summary");
+  let total = 0;
+  let msg = "Hello, I would like to book the following items:%0A";
+
+  cart.forEach(item => {
+    total += item.price;
+    summary.innerHTML += `
+      <div class="summary-card">
+        ${item.name} — ₦${item.price}
+      </div>`;
+    msg += `- ${item.name} (₦${item.price})%0A`;
+  });
+
+  msg += `%0ATotal Estimate: ₦${total}%0APlease confirm delivery details.`;
+
+  // 🔴 CHANGE TO YOUR MOM'S NUMBER
+  let phone = "2348012345678";
+
+  document.getElementById("whatsappLink").href =
+    `https://wa.me/${7057167143}?text=${measage}`;
+</script>
+
+</body>
+</html>

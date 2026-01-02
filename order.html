@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Products | Mom Provisions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">Mom Provisions</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="summary.html">Booking</a>
+  </nav>
+</header>
+
+<section class="page-title">
+  <h2>Available Products</h2>
+  <p>Select items to book. Prices are estimates.</p>
+</section>
+
+<section class="product-grid">
+
+    <!-- Bag of Rice -->
+  <div class="card">
+    <span class="tag">Wholesale</span>
+    <img src="images/rice.jfif" alt="Bag of Rice">    <h4>Bag of Rice (50kg)</h4>
+    <p class="price">₦55,000</p>
+    <button onclick="addToCart('Bag of Rice (50kg)', 55000)">Book Item</button>
+  </div>
+
+  <!-- Indomie -->
+  <div class="card">
+    <span class="tag">Fast Selling</span>
+    <img src="images/indomie.jfif" alt="Indomie Carton">
+    <h4>Indomie Carton</h4>
+    <p class="price">₦7,500</p>
+    <button onclick="addToCart('Indomie Carton', 7500)">Book Item</button>
+  </div>
+
+  <!-- Vegetable Oil -->
+  <div class="card">
+    <span class="tag">Available</span>
+    <img src="images/oil.jfif" alt="Vegetable Oil">
+    <h4>Vegetable Oil (25L)</h4>
+    <p class="price">₦32,000</p>
+    <button onclick="addToCart('Vegetable Oil (25L)', 32000)">Book Item</button>
+  </div>
+
+  <!-- Dangote Sugar -->
+  <div class="card">
+    <span class="tag">Available</span>
+    <img src="images/sugar.jfif" alt="Dangote Sugar">
+    <h4>Dangote Sugar (50kg)</h4>
+    <p class="price">₦42,000</p>
+    <button onclick="addToCart('Dangote Sugar (50kg)', 42000)">Book Item</button>
+  </div>
+
+  <!-- Peak Milk -->
+  <div class="card">
+    <span class="tag">Popular</span>
+    <img src="images/milk.jfif" alt="Peak Milk Carton">
+    <h4>Peak Milk Carton</h4>
+    <p class="price">₦9,500</p>
+    <button onclick="addToCart('Peak Milk Carton', 9500)">Book Item</button>
+  </div>
+
+  <!-- Tomato Paste -->
+  <div class="card">
+    <span class="tag">Popular</span>
+    <img src="images/tomato.jfif" alt="Tomato Paste Carton">
+    <h4>Tomato Paste Carton</h4>
+    <p class="price">₦6,500</p>
+    <button onclick="addToCart('Tomato Paste Carton', 6500)">Book Item</button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
